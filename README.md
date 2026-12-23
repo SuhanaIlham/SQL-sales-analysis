@@ -28,7 +28,3 @@ Python (pandas), SQLite, SQL (joins, CTEs, window functions).
 
 ## Limitations
 The data is from 2016 to 2018. The delivery results show a link, not proof of cause.
-
-## AI use
-I used Claude to guide my learning and draft queries and text.
-I ran the queries and checked the results myself.
