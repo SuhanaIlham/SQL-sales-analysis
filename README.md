@@ -1,16 +1,16 @@
-# SQL-sales-analysis
 
 # Olist E-commerce Sales Analysis (SQL)
 
 Late deliveries are linked to much lower ratings (2.27 vs 4.29 stars),
 and RJ is the first state to investigate.
-![Late vs on-time review scores](images/late_vs_ontime.png)
+<img src="images/late_vs_ontime.png" alt="Late vs on-time review scores" width="500">
 
 ## Key findings
 - Late orders average 2.27 stars, on-time orders 4.29.
 - RJ has a 12.1% late rate on 12,350 orders, compared with 4.5% in SP.
 - Monthly revenue grew from about R$112K (Jan 2017) to R$988K (Nov 2017),
   then stayed roughly flat in Jan to Aug 2018.
+- health_beauty earns the most (about R$1.23M), while bed_bath_table sells the most items.
 
 ## Recommendations
 - Review carriers, sellers and delivery estimates in RJ.
