@@ -4,6 +4,7 @@
 
 Late deliveries are linked to much lower ratings (2.27 vs 4.29 stars),
 and RJ is the first state to investigate.
+![Late vs on-time review scores](images/late_vs_ontime.png)
 
 ## Key findings
 - Late orders average 2.27 stars, on-time orders 4.29.
